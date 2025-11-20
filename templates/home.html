@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="pt-pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+</head>
+<body>
+    <h1>Contactos</h1>
+    <ul>
+        {% for contacto in contactos %}
+            <li>{{ contacto.nome }} - {{ contacto.telefone }} :
+                <a href="/editar/{{ contacto.id }}">Editar</a></li>
+                <a href="/apagar/{{ contacto.id }}">Apagar</a></li>
+        {% endfor %}
+    </ul><a href="/registar">Registar contacto</a>
+</body>
+</html>

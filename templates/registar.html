@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt-pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registar</title>
+</head>
+<body>
+    <h1>Registar Utilizador</h1>
+    <form method="POST" action="{{ url_for('registar') }}">
+        <label>
+            Nome:
+            <input type="text" name="nomeForm" required />
+        </label> <br>
+        <label>
+            Telefone:
+            <input type="text" name="telefoneForm" required />
+        </label> <br>
+        <input type="submit" value="Registar" />
+    </form>
+</body>
+</html>

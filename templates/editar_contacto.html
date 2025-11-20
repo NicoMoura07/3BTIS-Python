@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Editar Contacto</title>
+</head>
+<body>
+    <h1>Editar</h1>
+    <form action="" method="POST" action="editar_contacto.html">
+        <label>
+            Nome: <input type="text" name="nomeForm" required value="{{ contacto.nome }}" />
+        </label><br>
+        <label>
+            Telefone: <input type="text" name="telefoneForm" required value="{{ contacto.telefone }}"/>
+        </label><br>
+            <input type="submit" value="Editar" />
+    </form>
+</body>
+</html>
